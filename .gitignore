@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-electron/
+release/
+cards/*.png
+cards/*.jpg
+cards/*.jpeg
+cards/*.webp
+!cards/.gitkeep
+*.log
+.DS_Store
